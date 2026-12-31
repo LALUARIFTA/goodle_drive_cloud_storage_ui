@@ -1,5 +1,7 @@
 # Goodle Drive — Cloud Storage UI
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template dashboard penyimpanan cloud yang dibuat dengan HTML, CSS, dan JavaScript. Desain biru dengan sidebar melengkung, kartu folder, dan daftar file interaktif.
 
 [**Buka demo**](https://laluarifta.github.io/goodle_drive_cloud_storage_ui/)
